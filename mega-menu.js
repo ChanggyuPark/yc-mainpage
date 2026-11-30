@@ -182,9 +182,9 @@
 
     Array.prototype.forEach.call(lis, function (li) {
       var a = li.querySelector(":scope > a.menu-name");
-      var label = a ? a.textContent.trim() : "";
+      var label = a ? a.textContent.replace(/\s+/g, "") : "";
       var idx = -1;
-      for (var k = 0; k < MENUS.length; k++) if (MENUS[k].label === label) idx = k;
+      for (var k = 0; k < MENUS.length; k++) if (MENUS[k].label.replace(/\s+/g, "") === label) idx = k;
       if (idx < 0) {
         li.addEventListener("mouseenter", closeAll);
         return;

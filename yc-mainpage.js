@@ -1,7 +1,7 @@
 /* YC Mainpage FY27 — SIXSHOP loader v20261124-05 */
 (() => {
   'use strict';
-  const PAGE_ID = 'page2768172';
+  const PAGE_ID = 'page2769279';
   const APP_ID = 'yc-mainpage-fy27-app';
   const BASE = 'https://changgyupark.github.io/yc-mainpage/';
   const VERSION = '20261124-08';
